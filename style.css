@@ -1,0 +1,100 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: monospace;
+}
+
+body{
+    background-color: rgb(212, 185, 94);
+    color:whitesmoke;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#container{
+    background-color: rgb(112, 86, 46);
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 20px;
+    border-radius: 5px;
+    width: 50%;
+    max-width: 600px;
+}
+
+#lmHeading{
+    font-size: 3.5rem;
+}
+
+#usernameLabel{
+    font-size: 1.3rem;
+}
+
+#usernameInput{
+    width: 80%;
+    padding: 0.4rem;
+    border-radius: 5px;
+}
+
+#searchButton{
+    padding: 0.4rem;
+    border-radius: 5px;
+}
+
+#progress{
+    flex-direction: row;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 10px;
+    display: none;
+}
+
+.progress-circle{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 4px solid #299f5d;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: 1 rem;
+    color: white;
+    font-weight: 700;
+    background: conic-gradient(#299f5d var(--progress-degree, 0%), #283a2e 0%);
+}
+
+.stats-cards{
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: space-evenly;
+}
+
+h4{
+    font-size: 1rem;
+}
+
+.cards{
+    background-color: rgb(16, 82, 67);
+    width: 40%;
+    max-width: 290px;
+    padding: 20px;
+    border-radius: 10px;
+    font-size: 1rem;
+    min-height: 4rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+.cards h4{
+    text-align: center;
+}
+.cards p{
+    text-align: center;
+}
